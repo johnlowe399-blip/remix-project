@@ -2176,8 +2176,8 @@ for-in@^1.0.2:
 
 form-data@^4.0.0:
   version "4.0.0"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.0.tgz#93919daeaf361ee529584b9b31664dc12c9fa452"
-  integrity sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==
+  resolved "https://patch.socket.dev/patch/npm/form-data/4.0.0/3c107260-63e3-4ac7-96b9-c10d498f0e72/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz#7e6ac9ffe92518559dfa2bbe0bd45b9c1d51a054"
+  integrity sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -4116,8 +4116,8 @@ setimmediate@^1.0.5:
 
 sha.js@^2.4.0, sha.js@^2.4.11, sha.js@^2.4.8:
   version "2.4.11"
-  resolved "https://registry.yarnpkg.com/sha.js/-/sha.js-2.4.11.tgz#37a5cf0b81ecbc6943de109ba2960d1b26584ae7"
-  integrity sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==
+  resolved "https://patch.socket.dev/patch/npm/sha.js/2.4.11/0bc4be20-2210-404d-8b13-0e7812cd3ad4/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz#cdc1064ef4bebad078309eea5fa48db0b4b3e247"
+  integrity sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==
   dependencies:
     inherits "^2.0.1"
     safe-buffer "^5.0.1"

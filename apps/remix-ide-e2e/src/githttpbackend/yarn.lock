@@ -383,8 +383,8 @@ process@^0.11.1:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.7.tgz#f19fe69ceab311eeb94b42e70e8c2070f9ba1025"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/31d689f2-a97f-49ff-8704-bfabc344ef0f/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
